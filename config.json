@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "golangci/golangci-lint-action",
+    "synced_tag": "v9.3.0",
+    "synced_commit": "ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
+  }
+}
